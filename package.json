@@ -30,13 +30,13 @@
   "publishConfig": {
     "access": "public"
   },
-  "description": "MongoDB database driver for MASzuran",
+  "description": "MongoDB database driver for MASuzuran",
   "mas": {
     "hidden": false,
     "category": "storage",
     "description": {
-      "zh": "为 MASzuran 存储提供 MongoDB 后端",
-      "en": "MongoDB backend for MASzuran storage"
+      "zh": "为 MASuzuran 存储提供 MongoDB 后端",
+      "en": "MongoDB backend for MASuzuran storage"
     }
   },
   "autoMas": {
